@@ -24,9 +24,9 @@ public:
 };
 int main(){
     ProductOfNumbers s;
-    int k;
+    int k1;
     cout<<"Enter the value of k :- ";
-    cin>>k;
-    cout<<s.getProduct(k);
+    cin>>k1;
+    cout<<s.getProduct(k1);
     return 0;
 }
