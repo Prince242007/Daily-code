@@ -9,9 +9,9 @@ public :
 };
 int main(){
     Solution s;
-    int at,dt;
+    int at1,dt;
     cout<<"Enter the arrivalTime  and  delayedTime :- ";
-    cin>>at>>dt;
-    cout<<s.findDelayedArrivalTime(at,dt);
+    cin>>at1>>dt;
+    cout<<s.findDelayedArrivalTime(at1,dt);
     return 0;
 }
